@@ -1,0 +1,108 @@
+name: Apple iOS archive upload template
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "ApplePortfolio target to archive and upload"
+        required: true
+        default: "FolderPulse"
+      export_method:
+        description: "Export method"
+        required: true
+        default: "app-store-connect"
+
+jobs:
+  archive-upload:
+    name: Archive and upload ${{ github.event.inputs.target }}
+    runs-on: macos-latest
+    timeout-minutes: 60
+
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode.app
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Validate App Store Connect secrets
+        run: |
+          test -n "$ASC_KEY_ID"
+          test -n "$ASC_ISSUER_ID"
+          test -n "$ASC_API_KEY_P8"
+          test -n "$APPLE_TEAM_ID"
+
+      - name: Write App Store Connect API key
+        run: |
+          mkdir -p "$HOME/private_keys"
+          printf '%s' "$ASC_API_KEY_P8" > "$HOME/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+          chmod 600 "$HOME/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+
+      - name: Generate Xcode project
+        working-directory: ApplePortfolio
+        run: xcodegen generate
+
+      - name: Archive
+        working-directory: ApplePortfolio
+        run: |
+          TARGET="${{ github.event.inputs.target }}"
+          xcodebuild \
+            -project ApplePortfolio.xcodeproj \
+            -scheme "$TARGET" \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$PWD/build/${TARGET}.xcarchive" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            archive
+
+      - name: Create export options
+        working-directory: ApplePortfolio
+        run: |
+          cat > ExportOptions.plist <<'PLIST'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key>
+            <string>app-store-connect</string>
+            <key>signingStyle</key>
+            <string>automatic</string>
+            <key>destination</key>
+            <string>export</string>
+          </dict>
+          </plist>
+          PLIST
+
+      - name: Export IPA
+        working-directory: ApplePortfolio
+        run: |
+          TARGET="${{ github.event.inputs.target }}"
+          xcodebuild \
+            -exportArchive \
+            -archivePath "$PWD/build/${TARGET}.xcarchive" \
+            -exportPath "$PWD/build/export" \
+            -exportOptionsPlist "$PWD/ExportOptions.plist" \
+            -allowProvisioningUpdates \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            -authenticationKeyPath "$HOME/private_keys/AuthKey_${ASC_KEY_ID}.p8"
+
+      - name: Upload IPA to App Store Connect
+        working-directory: ApplePortfolio
+        run: |
+          IPA="$(find "$PWD/build/export" -name '*.ipa' -print -quit)"
+          test -n "$IPA"
+          xcrun altool \
+            --upload-app \
+            --type ios \
+            --file "$IPA" \
+            --apiKey "$ASC_KEY_ID" \
+            --apiIssuer "$ASC_ISSUER_ID"

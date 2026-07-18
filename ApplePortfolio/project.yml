@@ -1,0 +1,988 @@
+﻿name: ApplePortfolio
+options:
+  bundleIdPrefix: com.andre.portfolio
+settings:
+  base:
+    IPHONEOS_DEPLOYMENT_TARGET: '17.0'
+targets:
+  ClipboardReceipt:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ClipboardReceipt
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.clipboard.receipt
+        INFOPLIST_FILE: Apps/ClipboardReceipt/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  CsvColumnCleaner:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/CsvColumnCleaner
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.csv.column.cleaner
+        INFOPLIST_FILE: Apps/CsvColumnCleaner/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  DailyLogicPacks:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/DailyLogicPacks
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.daily.logic.packs
+        INFOPLIST_FILE: Apps/DailyLogicPacks/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  DailyStandupSpinner:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/DailyStandupSpinner
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.daily.standup.spinner
+        INFOPLIST_FILE: Apps/DailyStandupSpinner/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  DeskRafflePicker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/DeskRafflePicker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.desk.raffle.picker
+        INFOPLIST_FILE: Apps/DeskRafflePicker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  FilenameBatchButler:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/FilenameBatchButler
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.filename.batch.butler
+        INFOPLIST_FILE: Apps/FilenameBatchButler/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  FocusWindowTimer:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/FocusWindowTimer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.focus.window.timer
+        INFOPLIST_FILE: Apps/FocusWindowTimer/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  FolderPulse:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/FolderPulse
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.folder.pulse
+        INFOPLIST_FILE: Apps/FolderPulse/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  ImageResizeDesk:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ImageResizeDesk
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.image.resize.desk
+        INFOPLIST_FILE: Apps/ImageResizeDesk/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  LocalPasswordCard:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/LocalPasswordCard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.local.password.card
+        INFOPLIST_FILE: Apps/LocalPasswordCard/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MarkdownTableDesk:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MarkdownTableDesk
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.markdown.table.desk
+        INFOPLIST_FILE: Apps/MarkdownTableDesk/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MeetingCostClock:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MeetingCostClock
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.meeting.cost.clock
+        INFOPLIST_FILE: Apps/MeetingCostClock/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MicroBreakBingo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MicroBreakBingo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.micro.break.bingo
+        INFOPLIST_FILE: Apps/MicroBreakBingo/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniArtSupplyBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniArtSupplyBox
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.art.supply.box
+        INFOPLIST_FILE: Apps/MiniArtSupplyBox/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniBackpackChecklist:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniBackpackChecklist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.backpack.checklist
+        INFOPLIST_FILE: Apps/MiniBackpackChecklist/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniBirthdayGiftThankYouNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniBirthdayGiftThankYouNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.birthday.gift.thank.you.notes
+        INFOPLIST_FILE: Apps/MiniBirthdayGiftThankYouNotes/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniCarpoolRotationCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniCarpoolRotationCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.carpool.rotation.cards
+        INFOPLIST_FILE: Apps/MiniCarpoolRotationCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniFieldTripPackingList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniFieldTripPackingList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.field.trip.packing.list
+        INFOPLIST_FILE: Apps/MiniFieldTripPackingList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniHolidayCardAddressNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniHolidayCardAddressNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.holiday.card.address.notes
+        INFOPLIST_FILE: Apps/MiniHolidayCardAddressNotes/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniHomeFilterChangeLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniHomeFilterChangeLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.home.filter.change.log
+        INFOPLIST_FILE: Apps/MiniHomeFilterChangeLog/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniHomeworkTurnInLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniHomeworkTurnInLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.homework.turn.in.log
+        INFOPLIST_FILE: Apps/MiniHomeworkTurnInLog/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniJobQuotePad:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniJobQuotePad
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.job.quote.pad
+        INFOPLIST_FILE: Apps/MiniJobQuotePad/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniLessonPaymentNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniLessonPaymentNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.lesson.payment.notes
+        INFOPLIST_FILE: Apps/MiniLessonPaymentNotes/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniLostLibraryBookNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniLostLibraryBookNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.lost.library.book.notes
+        INFOPLIST_FILE: Apps/MiniLostLibraryBookNotes/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniLunchboxRotation:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniLunchboxRotation
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.lunchbox.rotation
+        INFOPLIST_FILE: Apps/MiniLunchboxRotation/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniMileageLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniMileageLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.mileage.log
+        INFOPLIST_FILE: Apps/MiniMileageLog/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniMovingBoxFinder:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniMovingBoxFinder
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.moving.box.finder
+        INFOPLIST_FILE: Apps/MiniMovingBoxFinder/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniPantryExpiryList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniPantryExpiryList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.pantry.expiry.list
+        INFOPLIST_FILE: Apps/MiniPantryExpiryList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniPlantWateringCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniPlantWateringCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.plant.watering.cards
+        INFOPLIST_FILE: Apps/MiniPlantWateringCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniRetrospectiveCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniRetrospectiveCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.retrospective.cards
+        INFOPLIST_FILE: Apps/MiniRetrospectiveCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniRoadTripSnackBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniRoadTripSnackBox
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.road.trip.snack.box
+        INFOPLIST_FILE: Apps/MiniRoadTripSnackBox/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  MiniWarrantyCardFile:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/MiniWarrantyCardFile
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.mini.warranty.card.file
+        INFOPLIST_FILE: Apps/MiniWarrantyCardFile/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  PocketPomodoroBoard:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PocketPomodoroBoard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.pocket.pomodoro.board
+        INFOPLIST_FILE: Apps/PocketPomodoroBoard/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QrLabelSheet:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QrLabelSheet
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.qr.label.sheet
+        INFOPLIST_FILE: Apps/QrLabelSheet/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QuickRefundTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QuickRefundTracker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.quick.refund.tracker
+        INFOPLIST_FILE: Apps/QuickRefundTracker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QuickReorderList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QuickReorderList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.quick.reorder.list
+        INFOPLIST_FILE: Apps/QuickReorderList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QuickScopeCreepLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QuickScopeCreepLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.quick.scope.creep.log
+        INFOPLIST_FILE: Apps/QuickScopeCreepLog/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QuickTextCaseKit:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QuickTextCaseKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.quick.text.case.kit
+        INFOPLIST_FILE: Apps/QuickTextCaseKit/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  QuickWatermarkStamp:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/QuickWatermarkStamp
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.quick.watermark.stamp
+        INFOPLIST_FILE: Apps/QuickWatermarkStamp/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  ReceiptPhotoSorter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ReceiptPhotoSorter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.receipt.photo.sorter
+        INFOPLIST_FILE: Apps/ReceiptPhotoSorter/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  ScreenshotBinder:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ScreenshotBinder
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.screenshot.binder
+        INFOPLIST_FILE: Apps/ScreenshotBinder/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  ScreenshotRedactionPen:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ScreenshotRedactionPen
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.screenshot.redaction.pen
+        INFOPLIST_FILE: Apps/ScreenshotRedactionPen/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  SimpleColorContrastCard:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/SimpleColorContrastCard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.simple.color.contrast.card
+        INFOPLIST_FILE: Apps/SimpleColorContrastCard/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  SimpleDepositTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/SimpleDepositTracker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.simple.deposit.tracker
+        INFOPLIST_FILE: Apps/SimpleDepositTracker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  SimpleGiftClosetList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/SimpleGiftClosetList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.simple.gift.closet.list
+        INFOPLIST_FILE: Apps/SimpleGiftClosetList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  SimpleHabitPunchcard:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/SimpleHabitPunchcard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.simple.habit.punchcard
+        INFOPLIST_FILE: Apps/SimpleHabitPunchcard/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  SimpleTimeZoneCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/SimpleTimeZoneCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.simple.time.zone.cards
+        INFOPLIST_FILE: Apps/SimpleTimeZoneCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyAfterSchoolPickupNotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyAfterSchoolPickupNotes
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.after.school.pickup.notes
+        INFOPLIST_FILE: Apps/TinyAfterSchoolPickupNotes/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyAllowanceIouCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyAllowanceIouCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.allowance.iou.cards
+        INFOPLIST_FILE: Apps/TinyAllowanceIouCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyChoreWheel:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyChoreWheel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.chore.wheel
+        INFOPLIST_FILE: Apps/TinyChoreWheel/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyClassroomGroupMaker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyClassroomGroupMaker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.classroom.group.maker
+        INFOPLIST_FILE: Apps/TinyClassroomGroupMaker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyClientFollowUpList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyClientFollowUpList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.client.follow.up.list
+        INFOPLIST_FILE: Apps/TinyClientFollowUpList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyCostumeClosetCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyCostumeClosetCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.costume.closet.cards
+        INFOPLIST_FILE: Apps/TinyCostumeClosetCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyCraftProjectBin:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyCraftProjectBin
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.craft.project.bin
+        INFOPLIST_FILE: Apps/TinyCraftProjectBin/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyDecisionSpinner:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyDecisionSpinner
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.decision.spinner
+        INFOPLIST_FILE: Apps/TinyDecisionSpinner/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyEquipmentCheckout:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyEquipmentCheckout
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.equipment.checkout
+        INFOPLIST_FILE: Apps/TinyEquipmentCheckout/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyFreezerInventoryCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyFreezerInventoryCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.freezer.inventory.cards
+        INFOPLIST_FILE: Apps/TinyFreezerInventoryCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyFridgeCleanoutList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyFridgeCleanoutList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.fridge.cleanout.list
+        INFOPLIST_FILE: Apps/TinyFridgeCleanoutList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyHotelDrawerCheckoutList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyHotelDrawerCheckoutList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.hotel.drawer.checkout.list
+        INFOPLIST_FILE: Apps/TinyHotelDrawerCheckoutList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyInvoiceLedger:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyInvoiceLedger
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.invoice.ledger
+        INFOPLIST_FILE: Apps/TinyInvoiceLedger/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyPartySupplyLeftovers:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyPartySupplyLeftovers
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.party.supply.leftovers
+        INFOPLIST_FILE: Apps/TinyPartySupplyLeftovers/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyPartyTeamPicker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyPartyTeamPicker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.party.team.picker
+        INFOPLIST_FILE: Apps/TinyPartyTeamPicker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyPermissionSlipTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyPermissionSlipTracker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.permission.slip.tracker
+        INFOPLIST_FILE: Apps/TinyPermissionSlipTracker/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyPetCareRotation:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyPetCareRotation
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.pet.care.rotation
+        INFOPLIST_FILE: Apps/TinyPetCareRotation/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyPracticeScheduleCards:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyPracticeScheduleCards
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.practice.schedule.cards
+        INFOPLIST_FILE: Apps/TinyPracticeScheduleCards/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinySnackStashList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinySnackStashList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.snack.stash.list
+        INFOPLIST_FILE: Apps/TinySnackStashList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinySportsGearBagList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinySportsGearBagList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.sports.gear.bag.list
+        INFOPLIST_FILE: Apps/TinySportsGearBagList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinySubscriptionCancelLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinySubscriptionCancelLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.subscription.cancel.log
+        INFOPLIST_FILE: Apps/TinySubscriptionCancelLog/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyUnitPriceCompare:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyUnitPriceCompare
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.unit.price.compare
+        INFOPLIST_FILE: Apps/TinyUnitPriceCompare/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+  TinyVacationPackingRefillList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TinyVacationPackingRefillList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.andre.portfolio.tiny.vacation.packing.refill.list
+        INFOPLIST_FILE: Apps/TinyVacationPackingRefillList/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '1'
+        CODE_SIGN_STYLE: Automatic
+

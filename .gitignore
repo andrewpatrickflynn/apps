@@ -1,0 +1,19 @@
+# Local/generated build output
+outputs/
+**/bin/
+**/obj/
+**/dist/
+**/DerivedData/
+**/*.xcarchive
+**/*.ipa
+**/*.dSYM
+
+# Xcode local state
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
